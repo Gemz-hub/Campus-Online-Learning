@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Campus icon">
+  <defs>
+    <linearGradient id="campus-orange" x1="14" y1="8" x2="114" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffb14d" />
+      <stop offset="52%" stop-color="#ff8b16" />
+      <stop offset="100%" stop-color="#ff6a00" />
+    </linearGradient>
+    <linearGradient id="campus-sheen" x1="64" y1="4" x2="64" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Squircle container matching Campus brand mark -->
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="url(#campus-orange)" />
+  <rect x="4.75" y="4.75" width="118.5" height="118.5" rx="29.25" fill="none" stroke="url(#campus-sheen)" stroke-width="1.5" />
+
+  <!-- Bold geometric "C" arch -->
+  <path
+    d="M 81.8 41.0 A 30 30 0 1 0 81.8 87.0"
+    fill="none"
+    stroke="#150c28"
+    stroke-width="14.5"
+    stroke-linecap="round"
+  />
+
+  <!-- Four-point knowledge spark nestled in the C opening -->
+  <path
+    d="M 88.5 49.5 C 89.6 58.6 93.4 62.4 102.5 63.5 C 93.4 64.6 89.6 68.4 88.5 77.5 C 87.4 68.4 83.6 64.6 74.5 63.5 C 83.6 62.4 87.4 58.6 88.5 49.5 Z"
+    fill="#150c28"
+  />
+
+  <!-- Subtle open-book spine accent dot -->
+  <circle cx="62.5" cy="64" r="5" fill="#150c28" opacity="0.24" />
+</svg>
